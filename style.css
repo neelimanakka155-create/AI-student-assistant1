@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0ff;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #273c75;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+}
+
+h2 {
+    color: #192a56;
+}
+
+button {
+    background-color: #4834d4;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #686de0;
+    .sidebar {
+    width: 200px;
+    background-color: #273c75;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+}
+
+.sidebar p {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+}
